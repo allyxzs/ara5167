@@ -1,0 +1,10 @@
+name: ara5167
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Cooperative Digital Games Chronicler — cooperative digital games chronicler with timeline, milestones, notes and retrospective (ARA 5167, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara5167:
+    main: src/main.cr
